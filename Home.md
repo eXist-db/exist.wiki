@@ -5,6 +5,7 @@
 * [Getting Help](http://demo.exist-db.org/exist/apps/doc/getting-help.xml)
 * [Troubleshooting](http://demo.exist-db.org/exist/apps/doc/troubleshooting.xml)
 * [Download](https://bintray.com/existdb/releases/exist)
+* [HipChat chatbox](https://www.hipchat.com/gEBQ3SNfp)
 
 
 # Modules
