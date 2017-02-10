@@ -9,8 +9,11 @@
 * [Getting Help](http://demo.exist-db.org/exist/apps/doc/getting-help.xml)
 * [HipChat chatbox](https://www.hipchat.com/gEBQ3SNfp)
 
-## Modules
-* [SVN](https://github.com/shabanovd/eXist-svn)
+## Applications 
+
+The following applications can be easily loaded into eXist-db using the provided XAR modules:
+
+* [SVN](https://github.com/shabanovd/eXist-svn) *
 * [Mongrel (MongoDB driver)](https://github.com/weXsol/Mongrel)
 * [Couchbase driver](https://github.com/weXsol/Couchbase)
 * [Ocular OCR](https://github.com/ljo/exist-ocular-ocr)
