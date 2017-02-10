@@ -18,3 +18,4 @@
 * [Stanford CoreNLP annotation pipeline library ](https://github.com/ljo/exist-stanford-corenlp)
 * [(TEI) Graphing for dynamic visualisation](https://github.com/ljo/exist-tei-graphing)
 * [Geospatial indexing of GML 2D geometries (geotools and HSQLDB)](https://github.com/ljo/exist-geospatial)
+* [SPARQL and RDF indexing (Jena TDB)](https://github.com/ljo/exist-sparql)
