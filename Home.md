@@ -11,3 +11,5 @@
 
 ## Modules
 * [SVN module](https://github.com/shabanovd/eXist-svn)
+* [Mongrel MongoDB](https://github.com/weXsol/Mongrel)
+* [Couchbase](https://github.com/weXsol/Couchbase)
