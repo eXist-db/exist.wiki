@@ -13,3 +13,8 @@
 * [SVN](https://github.com/shabanovd/eXist-svn)
 * [Mongrel (MongoDB driver)](https://github.com/weXsol/Mongrel)
 * [Couchbase driver](https://github.com/weXsol/Couchbase)
+* [Ocular OCR](https://github.com/ljo/exist-ocular-ocr)
+* [Mallet Machine Learning and Topic Modeling library](https://github.com/ljo/exist-mallet)
+* [Stanford CoreNLP annotation pipeline library ](https://github.com/ljo/exist-stanford-corenlp)
+* [(TEI) Graphing for dynamic visualisation](https://github.com/ljo/exist-tei-graphing)
+* [Geospatial indexing of GML 2D geometries (geotools and HSQLDB)](https://github.com/ljo/exist-geospatial)
