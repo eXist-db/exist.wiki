@@ -13,7 +13,6 @@
 
 The following applications can be easily loaded into eXist-db using the provided XAR modules:
 
-* [SVN](https://github.com/shabanovd/eXist-svn) *
 * [Mongrel (MongoDB driver)](https://github.com/weXsol/Mongrel)
 * [Couchbase driver](https://github.com/weXsol/Couchbase)
 * [Ocular OCR](https://github.com/ljo/exist-ocular-ocr)
@@ -22,3 +21,6 @@ The following applications can be easily loaded into eXist-db using the provided
 * [(TEI) Graphing for dynamic visualisation](https://github.com/ljo/exist-tei-graphing)
 * [Geospatial indexing of GML 2D geometries (geotools and HSQLDB)](https://github.com/ljo/exist-geospatial)
 * [SPARQL and RDF indexing (Jena TDB)](https://github.com/ljo/exist-sparql)
+
+Yet to be migrated:
+* [SVN](https://github.com/shabanovd/eXist-svn) 
