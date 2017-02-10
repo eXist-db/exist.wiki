@@ -5,6 +5,9 @@
 * [Download](https://bintray.com/existdb/releases/exist)
 
 ## Get Help
+
+The following links helps you to find community-driven support:
+
 * [Troubleshooting](http://demo.exist-db.org/exist/apps/doc/troubleshooting.xml)
 * [Getting Help](http://demo.exist-db.org/exist/apps/doc/getting-help.xml)
 * [HipChat chatbox](https://www.hipchat.com/gEBQ3SNfp)
