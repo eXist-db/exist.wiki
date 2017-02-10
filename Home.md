@@ -10,6 +10,6 @@
 * [HipChat chatbox](https://www.hipchat.com/gEBQ3SNfp)
 
 ## Modules
-* [SVN module](https://github.com/shabanovd/eXist-svn)
-* [Mongrel MongoDB](https://github.com/weXsol/Mongrel)
-* [Couchbase](https://github.com/weXsol/Couchbase)
+* [SVN](https://github.com/shabanovd/eXist-svn)
+* [Mongrel (MongoDB driver)](https://github.com/weXsol/Mongrel)
+* [Couchbase driver](https://github.com/weXsol/Couchbase)
