@@ -26,6 +26,7 @@ The following applications can be easily loaded into eXist-db using the provided
 * [SPARQL and RDF indexing (Jena TDB)](https://github.com/ljo/exist-sparql)
 * [JMS Messaging & Replication](https://github.com/eXist-db/messaging-replication)
 * [JFreechart](https://github.com/eXist-db/jfreechart)
+* [Schematron](https://github.com/Schematron/schematron-exist)
 
 Yet to be migrated:
 * [SVN](https://github.com/shabanovd/eXist-svn) 
