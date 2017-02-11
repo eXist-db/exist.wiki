@@ -37,3 +37,7 @@ The following applications can be easily loaded into eXist-db using the provided
 
 Yet to be migrated:
 * [SVN](https://github.com/shabanovd/eXist-svn) 
+
+
+Some more:
+* [php-eXist-db-Client](https://github.com/CuAnnan/php-eXist-db-Client)
