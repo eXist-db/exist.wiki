@@ -1,3 +1,6 @@
+This page contains a set of interesting and useful links regarding the eXist-db software.
+Parts might be migrated in the future.
+
 ## Important links
 * [Show Cases](http://showcases.exist-db.org)
 * [eXist XQuery Features Demo](http://demo.exist-db.org/exist/apps/demo/index.html)
