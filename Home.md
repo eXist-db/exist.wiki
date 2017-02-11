@@ -28,6 +28,9 @@ The following applications can be easily loaded into eXist-db using the provided
 * [JFreechart](https://github.com/eXist-db/jfreechart)
 * [Schematron](https://github.com/Schematron/schematron-exist)
 * [EFA-2.0 Provider implementation for eXistdb-3.0](https://gitlab.fokus.fraunhofer.de/efa-oss/efa-existdb)
+* [XQuery Markdown Parser](https://github.com/wolfgangmm/exist-markdown)
+* [Syriaca.org](https://github.com/srophe/srophe-eXist-app)
+* [A node.js client library](https://github.com/wolfgangmm/existdb-node)
 
 Yet to be migrated:
 * [SVN](https://github.com/shabanovd/eXist-svn) 
