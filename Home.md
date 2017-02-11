@@ -27,6 +27,7 @@ The following applications can be easily loaded into eXist-db using the provided
 * [JMS Messaging & Replication](https://github.com/eXist-db/messaging-replication)
 * [JFreechart](https://github.com/eXist-db/jfreechart)
 * [Schematron](https://github.com/Schematron/schematron-exist)
+* [EFA-2.0 Provider implementation for eXistdb-3.0](https://gitlab.fokus.fraunhofer.de/efa-oss/efa-existdb)
 
 Yet to be migrated:
 * [SVN](https://github.com/shabanovd/eXist-svn) 
